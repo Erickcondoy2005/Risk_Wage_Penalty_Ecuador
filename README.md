@@ -1,7 +1,7 @@
 > **ACADEMIC DISCLOSURE:**
 > Este repositorio contiene la replicación computacional y la extensión econométrica de mi investigación de pregrado realizada en la **Universidad Nacional de Loja (UNL)**, Facultad Jurídica, Social y Administrativa.
 >
-> El proyecto original, desarrollado en Stata, ha sido migrado exitosamente a una arquitectura **Python ** para demostrar la robustez de los algoritmos de inferencia causal (Propensity Score Matching) y auditar la estabilidad de los estimadores frente a problemas de separación perfecta.
+> El proyecto original, desarrollado en Stata, ha sido migrado exitosamente a una arquitectura **Python** para demostrar la robustez de los algoritmos de inferencia causal (Propensity Score Matching) y auditar la estabilidad de los estimadores frente a problemas de separación perfecta.
 >
 > **Autor:** Erick Condoy (Economista en Formación - UNL)
 > **Stack:** Python 3.9 | Statsmodels | Sklearn | Pandas

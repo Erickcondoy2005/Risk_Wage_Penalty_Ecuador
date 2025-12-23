@@ -1,23 +1,13 @@
-# --- ECS QUANT SECURITY PROTOCOL ---
-# Ignorar Data (Raw y Procesada)
 *.dta
 *.sav
 *.parquet
 *.csv
 *.xlsx
-
-# Ignorar Resultados Intermedios y Logs
 *.pkl
 *.log
 __pycache__/
 .ipynb_checkpoints/
 .DS_Store
-
-# Ignorar Entorno Virtual (si lo tienes ahí)
 .venv/
 env/
-
-# Mantener Outputs finales (Gráficos) si quieres mostrarlos,
-# PERO si pesan mucho, mejor ignóralos.
-# Por ahora, permitimos .png para que se vea el gráfico en el README
 !*.png

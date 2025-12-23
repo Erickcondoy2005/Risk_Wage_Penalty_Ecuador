@@ -190,3 +190,7 @@ Este estudio se adhiere a los estándares de transparencia científica, reconoci
 
 1. **Selección sobre No Observables:** Aunque el PSM corrige rigurosamente por observables (educación, edad), no puede controlar factores no medibles como la "aversión al riesgo" innata o la "habilidad blanda". Si los trabajadores más hábiles evitan sistemáticamente la calle por razones no capturadas en la encuesta, el estimador podría tener un sesgo remanente.
 2. **Naturaleza Transversal:** Al utilizar datos de corte transversal (ENEMDU 2024), se estima un efecto estático. No es posible observar la dinámica temporal de cómo un mismo individuo ve afectado su salario al transitar de un sector protegido a uno expuesto (falta de datos de panel).
+
+1. **Setup:** - Clonar el repositorio.
+   - Descargar la base `enemdu_personas_2024_anual.sav` desde el [INEC Ecuador](https://www.ecuadorencifras.gob.ec).
+   - Colocar el archivo en la carpeta local: `01_Data/Raw/PJ_Risk_Wage_Penalty`.
